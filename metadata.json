@@ -1,0 +1,7 @@
+{
+  "name": "Moving Co. Quote Estimator",
+  "description": "A lightweight and simple tool for moving companies to create inventory-based job estimates and get AI-powered market rate analysis to help close more deals.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
